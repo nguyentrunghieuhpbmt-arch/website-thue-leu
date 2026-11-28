@@ -1,0 +1,415 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9fafb;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+:root {
+    --camp-green: #2C5E3B;
+    --camp-green-hover: #1f452a;
+    --camp-orange: #E07A5F;
+    --camp-orange-hover: #d16447;
+    --camp-light: #F4F1DE;
+    --gray-bg: #f9fafb;
+    --gray-text: #4b5563;
+    --border-color: #e5e7eb;
+}
+
+
+.header {
+    background-color: var(--camp-green);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    color: var(--camp-orange);
+}
+
+.auth-buttons .btn {
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    margin-left: 10px;
+    transition: background-color 0.3s;
+}
+
+.btn-login {
+    background-color: white;
+    color: var(--camp-green);
+}
+
+.btn-login:hover {
+    background-color: #f3f4f6;
+}
+
+.btn-register {
+    background-color: var(--camp-orange);
+    color: white;
+}
+
+.btn-register:hover {
+    background-color: var(--camp-orange-hover);
+}
+
+
+.hero-banner {
+    background-color: var(--camp-orange);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    background-color: var(--camp-green);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--camp-green-hover);
+}
+
+
+.combo-section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    color: var(--camp-green);
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.combo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+
+.combo-card {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.combo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-hot {
+    border: 2px solid var(--camp-orange);
+    position: relative;
+}
+
+.badge-hot {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: var(--camp-orange);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-header {
+    background-color: var(--camp-light);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.card-header .icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.card-header h3 {
+    color: var(--camp-green);
+    font-size: 24px;
+}
+
+.card-header .subtitle {
+    color: var(--camp-orange);
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.card-body {
+    padding: 25px;
+    flex-grow: 1;
+}
+
+.card-body ul {
+    list-style: none;
+}
+
+.card-body li {
+    color: var(--gray-text);
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.card-footer {
+    padding: 20px 25px;
+    background-color: var(--gray-bg);
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-box .label {
+    display: block;
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.price-box .price {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--camp-orange);
+}
+
+.btn-primary-small, .btn-secondary-small {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-primary-small { background-color: var(--camp-green); }
+.btn-primary-small:hover { background-color: var(--camp-green-hover); }
+
+.btn-secondary-small { background-color: var(--camp-orange); }
+.btn-secondary-small:hover { background-color: var(--camp-orange-hover); }
+
+
+.surcharge-section {
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+}
+
+.surcharge-container {
+    background-color: var(--camp-green);
+    color: white;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.surcharge-info h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.surcharge-price-box {
+    background: white;
+    color: #333;
+    padding: 20px;
+    border-radius: 8px;
+    min-width: 300px;
+}
+
+.surcharge-price-box h4 {
+    color: var(--camp-green);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.price-big {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--camp-orange);
+}
+
+.price-unit {
+    color: var(--gray-text);
+    font-size: 14px;
+}
+
+.surcharge-price-box ul {
+    list-style: none;
+    margin-top: 15px;
+    color: var(--gray-text);
+    font-size: 14px;
+}
+
+
+.footer {
+    background-color: #1f2937;
+    color: #d1d5db;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer-title {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+@media (max-width: 768px) {
+    .header-container { flex-direction: column; gap: 15px; }
+    .hero-content h1 { font-size: 32px; }
+    .surcharge-container { flex-direction: column; text-align: center; }
+}
+
+.auth-section {
+    min-height: calc(100vh - 200px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.auth-container {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-container h2 {
+    color: var(--camp-green);
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--gray-text);
+    font-weight: bold;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--camp-green);
+}
+
+.btn-block {
+    width: 100%;
+    display: block;
+    text-align: center;
+    font-size: 16px;
+}
+
+.auth-links {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.auth-links a {
+    color: var(--camp-orange);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
